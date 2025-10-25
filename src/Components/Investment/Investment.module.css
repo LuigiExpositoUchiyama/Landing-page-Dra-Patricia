@@ -1,0 +1,199 @@
+.investmentContainer {
+  max-width: var(--container-desktop);
+  margin: 0 auto;
+  padding-top: 90px;
+  position: relative;
+  color: var(--color-3);
+  background: transparent;
+}
+
+.investmentHeader {
+  margin-bottom: 28px;
+}
+
+.investmentTitle {
+  font-size: 2rem;
+  line-height: 1.2;
+  font-weight: 700;
+  margin: 0;
+  color: var(--color-3);
+  letter-spacing: 0.2px;
+}
+
+.investmentGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 36px;
+}
+
+.investmentCard {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 26px 24px;
+  border: 1px solid rgba(0,0,0,0.06);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+}
+
+.cardTitle {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+  color: var(--color-3);
+  text-align: center;
+  letter-spacing: 0.2px;
+}
+
+.cardMode {
+  text-align: center;
+  margin: 0 0 14px 0;
+  color: #c09f78;
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: lowercase;
+}
+
+.cardText {
+  color: #4a4a4a;
+  line-height: 1.7;
+  font-size: 1rem;
+  opacity: 0.95;
+}
+
+.investmentFooter {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 28px;
+  align-items: center;
+  margin-top: 28px;
+}
+
+.perksList {
+  display: grid;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.perkItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #2d2d2d;
+  font-size: 1rem;
+}
+
+.perkIcon {
+  font-size: 20px;
+  color: #c09f78;
+  flex-shrink: 0;
+}
+
+.priceBlock {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.pricePanel {
+  background: #ffffff;
+  border: 1.5px solid #c9a883;
+  border-radius: 16px;
+  box-shadow: 0 10px 28px rgba(0,0,0,0.08);
+  padding: 20px 22px;
+  width: 320px;
+  display: grid;
+  gap: 14px;
+}
+
+.priceTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.installment {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  color: var(--color-3);
+}
+
+.currency {
+  font-size: 1rem;
+  font-weight: 700;
+  opacity: 0.9;
+}
+
+.amount {
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  line-height: 1;
+}
+
+.times {
+  font-size: 1rem;
+  font-weight: 700;
+  opacity: 0.85;
+}
+
+.badge {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #2d2d2d;
+  background: #f4e8d9;
+  border: 1px solid #c9a883;
+  padding: 6px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.separator {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(0,0,0,0.1), transparent);
+}
+
+.cashLine {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cashOff {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #2f7a47;
+}
+
+.cashValue {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-3);
+}
+
+@media (max-width: 1400px) {
+  .investmentContainer { max-width: var(--container-laptop); }
+}
+
+@media (max-width: 1024px) {
+  .investmentContainer {
+    max-width: var(--container-tablet);
+    padding-top: 60px;
+  }
+  .investmentGrid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .investmentTitle { font-size: 1.5rem; }
+  .cardTitle { font-size: 1.25rem; }
+}
+
+@media (max-width: 768px) {
+  .investmentContainer { max-width: var(--container-mobile); }
+  .investmentFooter {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+  .priceBlock { justify-content: center; }
+  .pricePanel { width: 100%; max-width: 360px; }
+}

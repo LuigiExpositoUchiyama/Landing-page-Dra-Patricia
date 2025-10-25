@@ -1,0 +1,111 @@
+.approachContainer {
+  max-width: var(--container-desktop);
+  margin: 0 auto;
+  padding-top: 90px;
+  position: relative;
+  color: var(--color-3);
+}
+
+.approachGrid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.approachLeft {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.approachTitle {
+  font-size: 2rem;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: .3px;
+  margin: 0 0 18px;
+  color: var(--color-3);
+}
+
+.approachLead {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: #4a4a4a;
+  opacity: .95;
+  margin: 0 0 12px;
+  max-width: 680px;
+}
+
+.approachImageWrap {
+  margin-top: 24px;
+}
+
+.approachImage {
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  border-radius: 14px;
+  object-fit: cover;
+  border: 1px solid rgba(0,0,0,.06);
+  box-shadow: 0 6px 24px rgba(0,0,0,.06);
+}
+
+.approachRight {
+  display: grid;
+  gap: 18px;
+}
+
+.approachPill {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #f3f6f8;
+  padding: 16px 18px;
+  border-radius: 14px;
+  border: 1px solid rgba(0,0,0,.06);
+  box-shadow: 0 2px 10px rgba(0,0,0,.04);
+}
+
+.approachIcon {
+  display: grid;
+  place-items: center;
+  font-size: 20px;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: #fff;
+  border: 1px solid rgba(0,0,0,.06);
+}
+
+.approachPillText {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #2d2d2d;
+}
+
+@media (max-width: 1400px) {
+  .approachContainer { max-width: var(--container-laptop); }
+}
+
+@media (max-width: 1024px) {
+  .approachContainer { 
+    max-width: var(--container-tablet); 
+    padding-top: 60px; 
+  }
+  .approachGrid { 
+    grid-template-columns: 1fr; 
+    gap: 28px; 
+    align-items: start; 
+  }
+  .approachTitle { font-size: 1.5rem; }
+  .approachLeft { justify-content: flex-start; }
+  .approachRight { gap: 14px; }
+  .approachImage { max-width: 640px; }
+}
+
+@media (max-width: 768px) {
+  .approachContainer { max-width: var(--container-mobile); }
+  .approachPill { padding: 14px 16px; }
+  .approachIcon { width: 34px; height: 34px; font-size: 18px; }
+}

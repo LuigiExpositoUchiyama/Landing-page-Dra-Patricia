@@ -1,0 +1,13 @@
+.footer {
+  text-align: center;
+  margin: 120px 0px 15px;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: var(--color-2);
+}
+
+@media (max-width: 850px) {
+  .footer {
+    margin-top: 60px;
+  }
+}

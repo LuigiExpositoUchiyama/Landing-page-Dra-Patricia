@@ -1,0 +1,78 @@
+.introContainer {
+  max-width: var(--container-desktop);
+  margin: 0 auto;
+  position: relative;
+}
+
+.introGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* imagem | texto */
+  align-items: center;
+  gap: 30px;
+}
+
+.introText {
+  color: var(--color-3);
+}
+
+.introText p {
+  margin: 15px 0 0;
+  max-width: 660px;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--color-3);
+  opacity: 0.95;
+}
+
+/* Botão */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.contactButton {
+  display: flex;
+  align-items: center;
+  padding: 0 5px;
+}
+
+.introImageContainer {
+  display: flex;
+  align-items: center;
+  justify-content: initial;
+}
+
+.introImg {
+  width: 600px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+/* Responsivo */
+@media (max-width: 1400px) {
+  .introContainer { max-width: var(--container-laptop); }
+  .introGrid { gap: 24px; }
+  .introImg { width: 530px; }
+}
+
+@media (max-width: 1024px) {
+  .introContainer { max-width: var(--container-tablet); }
+  .introGrid { grid-template-columns: 1fr; gap: 20px; }
+  .introText { order: -1; padding-top: 0px;}
+  .introImageContainer { order: 1; margin: 0 auto;}
+  .introImg { width: 100%; max-width: 600px; }
+  .introText h1 { font-size: 1.5rem; }
+  .actions {  margin-bottom: 30px; }
+
+  /* Centraliza o botão */
+  .actions { justify-content: center; }
+}
+
+@media (max-width: 768px) {
+  .introContainer { max-width: var(--container-mobile); }
+  .introGrid { gap: 0px; }
+  .introImg { width: 100%; max-width: 390px; }
+}

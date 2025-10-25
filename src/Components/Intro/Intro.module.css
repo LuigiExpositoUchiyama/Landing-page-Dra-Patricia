@@ -1,0 +1,106 @@
+.introContainer {
+  max-width: var(--container-desktop);
+  margin: 0 auto;
+  padding-top: 72px;            
+  position: relative;          
+}
+
+.introContainer::after {
+  content: "";
+  position: absolute;
+  bottom: 90px;
+  left: 0;
+  transform: translateX(-50%);
+  width: 90%;                
+  height: 1px;
+  background-color: var(--color-2); 
+}
+
+
+.introGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 32px;         
+}
+
+.introText {
+  color: var(--color-3);
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+
+.introText h1 {
+  max-width: 560px;
+  font-size: 2rem;         
+  line-height: 1.25;
+  color: var(--color-3);            
+  letter-spacing: 0.2px;     
+  font-weight: 600;
+}
+
+.introText p {
+  margin: 24px 0 0;
+  max-width: 660px;
+  font-size: 1rem;
+  line-height: 1.7;           
+  color: #4a4a4a;
+  opacity: 0.95;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.contactButton {
+  display: flex;
+  align-items: center;
+  padding: 0 5px;
+}
+
+.introImageContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.introImg {
+  width: 420px;             
+  height: auto;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 1px solid rgba(0,0,0,0.06);
+  box-shadow: 0 6px 24px rgba(0,0,0,0.06);  
+}
+
+/* Responsivo */
+@media (max-width: 1400px) {
+  .introContainer { max-width: var(--container-laptop); }
+  .introGrid { gap: 24px; }
+  .introImg { width: 440px; }
+}
+
+@media (max-width: 1024px) {
+  .introContainer { max-width: var(--container-tablet); padding-top: 56px; }
+  .introGrid { grid-template-columns: 1fr 3fr; gap: 28px; }
+  .introText h1 { font-size: 1.5rem; }
+  .introText p { font-size: 1rem; }
+
+  .introImageContainer { order: -1 ;}
+  .introImg { width: 300px; }
+
+  .introContainer::after {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .introContainer { max-width: var(--container-mobile); padding-top: 48px; }
+  .introGrid { grid-template-columns: 1fr; gap: 20px; }
+  .actions { margin-top: 14px; }
+  .introImageContainer { order: 0 ;}
+  .introImg { width: 100%; }
+}
